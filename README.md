@@ -63,8 +63,8 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
   <div class="research-categories" role="group" aria-label="Data-Centric AI topics">
     <button type="button" class="research-category publication-filter" data-filter="preference-conflict" aria-controls="paper-list" aria-pressed="false">⚖️ Preference Conflict</button>
     <button type="button" class="research-category publication-filter" data-filter="cognitive-and-social-computing" aria-controls="paper-list" aria-pressed="false">👥 Cognitive and Social Computing</button>
-    <button type="button" class="research-category publication-filter" data-filter="data-mixing" aria-controls="paper-list" aria-pressed="false">🔀 Data Mixing</button>
     <button type="button" class="research-category publication-filter" data-filter="data-selection" aria-controls="paper-list" aria-pressed="false">🔍 Data Selection</button>
+    <button type="button" class="research-category publication-filter" data-filter="data-mixing" aria-controls="paper-list" aria-pressed="false">🔀 Data Mixing</button>
   </div>
 </div>
 

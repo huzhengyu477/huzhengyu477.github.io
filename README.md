@@ -63,6 +63,7 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
   <div class="research-categories" role="group" aria-label="Data-Centric AI topics">
     <button type="button" class="research-category publication-filter" data-filter="preference-data" aria-controls="paper-list" aria-pressed="false">⚖️ Preference Data</button>
     <button type="button" class="research-category publication-filter" data-filter="dataset-construction" aria-controls="paper-list" aria-pressed="false">🗂️ Dataset Construction</button>
+    <button type="button" class="research-category publication-filter" data-filter="data-mixing" aria-controls="paper-list" aria-pressed="false">🔀 Data Mixing</button>
     <button type="button" class="research-category publication-filter" data-filter="data-selection" aria-controls="paper-list" aria-pressed="false">🔍 Data Selection</button>
   </div>
 </div>
@@ -148,10 +149,10 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
   <div class="paper-year-group" data-year="2023">
     <h3 class="paper-year-heading">2023</h3>
     <ul class="paper-list">
-      <li data-category="dataset-construction">
+      <li data-category="data-mixing">
         <a class="paper-title" href="https://arxiv.org/abs/2305.12224">On the Trade-off of Intra-/Inter-class Diversity for Supervised Pre-training</a>
         <div class="paper-authors">Jieyu Zhang*, Bohan Wang*, <strong><u>Zhengyu Hu</u></strong>, Pang Wei Koh, Alexander Ratner.</div>
-        <div class="paper-tags"><span class="venue venue-main">NeurIPS 2023</span><span class="paper-category">🗂️ Dataset Construction</span></div>
+        <div class="paper-tags"><span class="venue venue-main">NeurIPS 2023</span><span class="paper-category">🔀 Data Mixing</span></div>
       </li>
       <li data-category="data-selection">
         <a class="paper-title" href="https://dl.acm.org/doi/pdf/10.1145/3580305.3599414">Leveraging Relational Graph Neural Network for Transductive Model Ensemble</a>

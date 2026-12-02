@@ -35,9 +35,7 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
 - **[May 2025]** [Editable Concept Bottleneck Models](https://arxiv.org/pdf/2405.15476) was accepted to **ICML 2025**.
 - **[Nov. 2024]** I joined **Microsoft Research Asia** as a research intern.
 - **[Sep. 2024]** [Let's Ask GNN: Empowering Large Language Model for Graph In-Context Learning](https://arxiv.org/pdf/2410.07074) was accepted to **EMNLP 2024**.
-- **[Jun. 2024]** I began a research internship at the **University of Washington, Seattle** with Prof. Ranjay Krishna and Dr. Jieyu Zhang.
 - **[Feb. 2024]** I joined **Meituan's Foundation Model Group** as a research intern.
-- **[Jan. 2024]** I began a research internship at **Northwestern University** with Prof. Kaize Ding.
 - **[Sep. 2023]** [On the Trade-off of Intra-/Inter-class Diversity for Supervised Pre-training](https://arxiv.org/abs/2305.12224) was accepted to **NeurIPS 2023**.
 
 </div>

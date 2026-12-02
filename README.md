@@ -1,11 +1,19 @@
 # Hi! I am Zhengyu Hu🤗
 
-I am a Ph.D. student at the **University of Washington, Seattle**, advised by Prof. <a class="person" href="https://scholar.google.com/citations?hl=en&user=EEoNZ7NbVzMC&view_op=list_works&sortby=pubdate">Radha Poovendran</a>. I get my M.Phil. degree at the **Hong Kong University of Science and Technology**, advised by Prof. <a class="person" href="https://scholar.google.com/citations?user=cVDF1tkAAAAJ">Hui Xiong</a>. I am currently a research intern at <img class="brand-logo" src="/assets/img/logos/qwen.png" alt="Qwen"> **Qwen Team, Foundation Model Group**. Now, my work focuses on post-training (e.g., RL and OPD) for long-horizon agentic training. <span class="badge badge-accent">Working for the Qwen3.5 / 3.6 / 3.7 / 3.8 / 4.0... series</span> Previously, I interned at <img class="brand-logo" src="/assets/img/logos/microsoft.svg" alt="Microsoft"> **Microsoft Research Asia (MSRA)**, supervised by Dr. <a class="person" href="https://scholar.google.com/citations?user=5EQfAFIAAAAJ">Xing Xie</a>, Dr. <a class="person" href="https://scholar.google.com/citations?user=B-d1EHAAAAAJ">Nicholas Jing Yuan</a>, and Dr. <a class="person" href="https://scholar.google.com/citations?user=tSq7dIkAAAAJ">Jianxun Lian</a>. My research focuses on <strong>Data-Centric AI</strong> and <strong>Agentic Systems</strong> for <strong>Large Language / Multimodal Models</strong>.
+I am a Ph.D. student at the **University of Washington, Seattle**, advised by Prof. <a class="person" href="https://scholar.google.com/citations?hl=en&user=EEoNZ7NbVzMC&view_op=list_works&sortby=pubdate">Radha Poovendran</a>. I get my M.Phil. degree at the **Hong Kong University of Science and Technology**, advised by Prof. <a class="person" href="https://scholar.google.com/citations?user=cVDF1tkAAAAJ">Hui Xiong</a>. My research focuses on <strong>Data-Centric AI</strong> and <strong>Agentic Systems</strong> for <strong>Large Language / Multimodal Models</strong>.
 
+---
 
+## Internships
 
-
-
+- <img class="brand-logo" src="/assets/img/logos/qwen.png" alt=""> **Alibaba ([Qwen Team](https://github.com/QwenLM), Foundation Model Group, VL Team)** · Research Intern · 2026.09–2027.03<br>
+  My current work focuses on post-training (e.g., RL and OPD) for long-horizon agentic training.
+- <img class="brand-logo" src="/assets/img/logos/qwen.png" alt=""> **Alibaba ([Qwen Team](https://github.com/QwenLM), Foundation Model Group, Post-training Team)** · Research Intern · 2025.12–2026.09<br>
+  <span class="badge badge-accent">Contributed to the development of the Qwen 3.5 / 3.6 / 3.7 / 3.8 / 3.9 / 4.0 model family</span>
+- <img class="brand-logo" src="/assets/img/logos/microsoft.svg" alt=""> **Microsoft Research Asia (MSRA)** · Research Intern · 2024.11–2025.12<br>
+  Supervised by Dr. <a class="person" href="https://scholar.google.com/citations?user=5EQfAFIAAAAJ">Xing Xie</a>, Dr. <a class="person" href="https://scholar.google.com/citations?user=B-d1EHAAAAAJ">Nicholas Jing Yuan</a>, and Dr. <a class="person" href="https://scholar.google.com/citations?user=tSq7dIkAAAAJ">Jianxun Lian</a>.
+- <img class="brand-logo" src="/assets/img/logos/meituan.svg" alt=""> **Meituan (Foundation Model Group)** · Research Intern · 2024.02–2024.11<br>
+  Supervised by Dr. <a class="person" href="https://scholar.google.com/citations?user=janU39IAAAAJ">Jingang Wang</a> and Dr. <a class="person" href="https://scholar.google.com/citations?user=PqrvpbkAAAAJ">Zhengyu Chen</a>.
 
 ---
 

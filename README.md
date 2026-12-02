@@ -1,6 +1,6 @@
 # Hi! I am Zhengyu Hu🤗
 
-I am a Ph.D. student at the **University of Washington, Seattle**, advised by Prof. <a class="person" href="https://scholar.google.com/citations?hl=en&user=EEoNZ7NbVzMC&view_op=list_works&sortby=pubdate">Radha Poovendran</a>. I get my M.Phil. degree at the **Hong Kong University of Science and Technology**, advised by Prof. <a class="person" href="https://scholar.google.com/citations?user=cVDF1tkAAAAJ">Hui Xiong</a>. My research focuses on <strong>Data-Centric AI</strong> and <strong>Agentic Systems</strong> for <strong>Large Language / Multimodal Models</strong>.
+I am a Ph.D. student at the **University of Washington, Seattle**, advised by Prof. <a class="person" href="https://scholar.google.com/citations?hl=en&user=EEoNZ7NbVzMC&view_op=list_works&sortby=pubdate">Radha Poovendran</a>. I get my M.Phil. degree at the **Hong Kong University of Science and Technology**, advised by Prof. <a class="person" href="https://scholar.google.com/citations?user=cVDF1tkAAAAJ">Hui Xiong</a>. My research focuses on <strong>Data-Centric AI</strong> and <strong>Agentic Systems</strong> for <strong>Large Language / Multimodal Models</strong>. I work closely with Dr. <a class="person" href="https://jieyuz2.github.io/">Jieyu Zhang</a> and Prof. <a class="person" href="http://www.ranjaykrishna.com/index.html">Ranjay Krishna</a> on <strong>Data-Centric AI and Multimodal Models</strong>.
 
 ---
 

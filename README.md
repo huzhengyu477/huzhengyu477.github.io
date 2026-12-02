@@ -8,7 +8,7 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
 
 - <img class="brand-logo" src="/assets/img/logos/qwen.png" alt=""> **Alibaba ([Qwen Team](https://github.com/QwenLM), Foundation Model Group, VL Team)** · Research Intern · 2026.09–2027.03
 - <img class="brand-logo" src="/assets/img/logos/qwen.png" alt=""> **Alibaba ([Qwen Team](https://github.com/QwenLM), Foundation Model Group, Post-training Team)** · Research Intern · 2025.12–2026.09<br>
-  My current work focuses on post-training (e.g., RL and OPD) for long-horizon agentic training.<br><span class="badge badge-accent">Contributed to the development of the Qwen 3.5 / 3.6 / 3.7 / 3.8 / 4.0 model family</span>
+  **My current work focuses on post-training (e.g., RL and OPD) for long-horizon agentic training.**<br><span class="badge badge-accent">Contributed to the development of the Qwen 3.5 / 3.6 / 3.7 / 3.8 / 4.0 model family</span>
 - <img class="brand-logo" src="/assets/img/logos/microsoft.svg" alt=""> **Microsoft Research Asia (MSRA)** · Social Computing Group · Research Intern · 2024.11–2025.12<br>
   Supervised by Dr. <a class="person" href="https://scholar.google.com/citations?user=5EQfAFIAAAAJ">Xing Xie</a>, Dr. <a class="person" href="https://scholar.google.com/citations?user=B-d1EHAAAAAJ">Nicholas Jing Yuan</a>, and Dr. <a class="person" href="https://scholar.google.com/citations?user=tSq7dIkAAAAJ">Jianxun Lian</a>.
 - <img class="brand-logo" src="/assets/img/logos/meituan.svg" alt=""> **Meituan (Foundation Model Group)** · Research Intern · 2024.02–2024.11<br>

@@ -27,7 +27,7 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
 - **[May 2026]** We released **Qwen3.7-Max**, an agent model for coding, office automation, and long-running tasks. [Blog](https://qwen.ai/blog?id=qwen3.7)
 - **[Apr. 2026]** We released **Qwen3.6-Plus**, with improved agentic coding and multimodal reasoning. [Blog](https://qwen.ai/blog?id=qwen3.6)
 - **[Mar. 2026]** I announced that I would join the **University of Washington, Seattle** as a Ph.D. student.
-- **[Feb. 2026]** We released **Qwen3.5-397B-A17B**, an open-weight model for multimodal agents. [Blog](https://qwen.ai/blog?id=qwen3.5)
+- **[Feb. 2026]** We released the **Qwen3.5 series** for multimodal agents. [Blog](https://qwen.ai/blog?id=qwen3.5)
 - **[Dec. 2025]** I joined Alibaba's [Qwen Team](https://github.com/QwenLM) as a research intern.
 - **[Nov. 2025]** [Towards Acyclic Preference Evaluation of Language Models via Multiple Evaluators](https://arxiv.org/pdf/2410.12869) was accepted to **AAAI 2026**.
 - **[Sep. 2025]** [Unveiling the Learning Mind of Language Models](https://arxiv.org/pdf/2506.13464) was accepted to **NeurIPS 2025**.

@@ -20,7 +20,7 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
 
 <div class="news-scroll" role="region" aria-labelledby="news" tabindex="0" markdown="1">
 
-- **[Nov. 2026]** We introduced [**Infrathon**](https://infrathonx.github.io/), a benchmark that tests how well language agents optimize real-world AI infrastructure over long horizons. Thanks to [Xiao Teng](https://tengxiao1.github.io/), [Noah A. Smith](https://nasmith.github.io/), and all our collaborators for their help. [Paper](https://arxiv.org/pdf/2611.11995) · [Homepage](https://infrathonx.github.io/) · [Blog](https://infrathonx.github.io/blog.html)
+- **[Nov. 2026]** We introduced [**Infrathon**](https://infrathonx.github.io/), a benchmark that tests how well language agents optimize real-world AI infrastructure over long horizons. Thanks to Dr. [Xiao Teng](https://tengxiao1.github.io/), Prof. [Noah A. Smith](https://nasmith.github.io/), and all our collaborators for their help. [Paper](https://arxiv.org/pdf/2611.11995) · [Homepage](https://infrathonx.github.io/) · [Blog](https://infrathonx.github.io/blog.html)
 - **[Nov. 2026]** We released **Qwen4-Max** with native vision and improved performance on long-running tasks. [Blog](https://qwen.ai/blog?id=qwen4-max)
 - **[Sep. 2026]** Our paper [Population-Aligned Persona Generation for LLM-based Social Simulation](https://arxiv.org/pdf/2509.10127) was accepted to **NeurIPS 2026**.
 - **[Aug. 2026]** Our paper [When the Strongest Teacher Is Not the Best Teacher: Student-Centric Answer Selection](https://arxiv.org/abs/2605.26872) was accepted to **EMNLP 2026**.

@@ -20,24 +20,24 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
 
 <div class="news-scroll" role="region" aria-labelledby="news" tabindex="0" markdown="1">
 
-- **[Nov. 2026]** We introduced [**Infrathon**](https://infrathonx.github.io/), a benchmark for language agents tackling real-world AI infrastructure optimization over long horizons. Thanks to [Xiao Teng](https://tengxiao1.github.io/), [Noah A. Smith](https://homes.cs.washington.edu/~nasmith/), and all our collaborators for their help. [Paper](https://arxiv.org/pdf/2611.11995) · [Homepage](https://infrathonx.github.io/) · [Blog](https://infrathonx.github.io/blog.html)
-- **[Nov. 2026]** We released **Qwen4-Max**, with native vision and stronger long-horizon task execution. [Blog](https://qwen.ai/blog?id=qwen4-max)
-- **[Sep. 2026]** [Population-Aligned Persona Generation for LLM-based Social Simulation](https://arxiv.org/pdf/2509.10127) was accepted to **NeurIPS 2026**.
-- **[Aug. 2026]** [When the Strongest Teacher Is Not the Best Teacher: Student-Centric Answer Selection](https://arxiv.org/abs/2605.26872) was accepted to **EMNLP 2026**.
+- **[Nov. 2026]** We introduced [**Infrathon**](https://infrathonx.github.io/), a benchmark that tests how well language agents optimize real-world AI infrastructure over long horizons. Thanks to [Xiao Teng](https://tengxiao1.github.io/), [Noah A. Smith](https://nasmith.github.io/), and all our collaborators for their help. [Paper](https://arxiv.org/pdf/2611.11995) · [Homepage](https://infrathonx.github.io/) · [Blog](https://infrathonx.github.io/blog.html)
+- **[Nov. 2026]** We released **Qwen4-Max** with native vision and improved performance on long-running tasks. [Blog](https://qwen.ai/blog?id=qwen4-max)
+- **[Sep. 2026]** Our paper [Population-Aligned Persona Generation for LLM-based Social Simulation](https://arxiv.org/pdf/2509.10127) was accepted to **NeurIPS 2026**.
+- **[Aug. 2026]** Our paper [When the Strongest Teacher Is Not the Best Teacher: Student-Centric Answer Selection](https://arxiv.org/abs/2605.26872) was accepted to **EMNLP 2026**.
 - **[Aug. 2026]** We released **Qwen3.8-Max**, a 2.4-trillion-parameter model for coding and complex workflows. [Blog](https://qwen.ai/blog?id=qwen3.8)
-- **[May 2026]** We released **Qwen3.7-Max**, an agent model for coding, office automation, and long-running tasks. [Blog](https://qwen.ai/blog?id=qwen3.7)
-- **[Apr. 2026]** We released **Qwen3.6-Plus**, with improved agentic coding and multimodal reasoning. [Blog](https://qwen.ai/blog?id=qwen3.6)
-- **[Mar. 2026]** I announced that I would join the **University of Washington, Seattle** as a Ph.D. student.
+- **[May 2026]** We released **Qwen3.7-Max**, built for coding, office automation, and long-running tasks. [Blog](https://qwen.ai/blog?id=qwen3.7)
+- **[Apr. 2026]** We released **Qwen3.6-Plus** with improved agentic coding and multimodal reasoning. [Blog](https://qwen.ai/blog?id=qwen3.6)
+- **[Mar. 2026]** I’m honored to be joining the **University of Washington, Seattle**, as a Ph.D. student.
 - **[Feb. 2026]** We released the **Qwen3.5 series** for multimodal agents. [Blog](https://qwen.ai/blog?id=qwen3.5)
 - **[Dec. 2025]** I joined Alibaba's [Qwen Team](https://github.com/QwenLM) as a research intern.
-- **[Nov. 2025]** [Towards Acyclic Preference Evaluation of Language Models via Multiple Evaluators](https://arxiv.org/pdf/2410.12869) was accepted to **AAAI 2026**.
-- **[Sep. 2025]** [Unveiling the Learning Mind of Language Models](https://arxiv.org/pdf/2506.13464) was accepted to **NeurIPS 2025**.
-- **[Aug. 2025]** [Explaining Length Bias in LLM-Based Preference Evaluations](https://arxiv.org/pdf/2407.01085) was accepted to **EMNLP 2025**.
-- **[May 2025]** [Editable Concept Bottleneck Models](https://arxiv.org/pdf/2405.15476) was accepted to **ICML 2025**.
+- **[Nov. 2025]** Our paper [Towards Acyclic Preference Evaluation of Language Models via Multiple Evaluators](https://arxiv.org/pdf/2410.12869) was accepted to **AAAI 2026**.
+- **[Sep. 2025]** Our paper [Unveiling the Learning Mind of Language Models](https://arxiv.org/pdf/2506.13464) was accepted to **NeurIPS 2025**.
+- **[Aug. 2025]** Our paper [Explaining Length Bias in LLM-Based Preference Evaluations](https://arxiv.org/pdf/2407.01085) was accepted to **EMNLP 2025**.
+- **[May 2025]** Our paper [Editable Concept Bottleneck Models](https://arxiv.org/pdf/2405.15476) was accepted to **ICML 2025**.
 - **[Nov. 2024]** I joined **Microsoft Research Asia** as a research intern.
-- **[Sep. 2024]** [Let's Ask GNN: Empowering Large Language Model for Graph In-Context Learning](https://arxiv.org/pdf/2410.07074) was accepted to **EMNLP 2024**.
+- **[Sep. 2024]** Our paper [Let's Ask GNN: Empowering Large Language Model for Graph In-Context Learning](https://arxiv.org/pdf/2410.07074) was accepted to **EMNLP 2024**.
 - **[Feb. 2024]** I joined **Meituan's Foundation Model Group** as a research intern.
-- **[Sep. 2023]** [On the Trade-off of Intra-/Inter-class Diversity for Supervised Pre-training](https://arxiv.org/abs/2305.12224) was accepted to **NeurIPS 2023**.
+- **[Sep. 2023]** Our paper [On the Trade-off of Intra-/Inter-class Diversity for Supervised Pre-training](https://arxiv.org/abs/2305.12224) was accepted to **NeurIPS 2023**.
 
 </div>
 

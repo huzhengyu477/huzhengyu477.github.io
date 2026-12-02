@@ -61,7 +61,7 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
 <div class="research-umbrella">
   <div class="research-umbrella-label">🌐 Data-Centric AI</div>
   <div class="research-categories" role="group" aria-label="Data-Centric AI topics">
-    <button type="button" class="research-category publication-filter" data-filter="preference-data" aria-controls="paper-list" aria-pressed="false">⚖️ Preference Data</button>
+    <button type="button" class="research-category publication-filter" data-filter="preference-conflict" aria-controls="paper-list" aria-pressed="false">⚖️ Preference Conflict</button>
     <button type="button" class="research-category publication-filter" data-filter="cognitive-and-social-computing" aria-controls="paper-list" aria-pressed="false">🧠 Cognitive and Social Computing</button>
     <button type="button" class="research-category publication-filter" data-filter="data-mixing" aria-controls="paper-list" aria-pressed="false">🔀 Data Mixing</button>
     <button type="button" class="research-category publication-filter" data-filter="data-selection" aria-controls="paper-list" aria-pressed="false">🔍 Data Selection</button>
@@ -109,10 +109,10 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
         <div class="paper-authors"><strong><u>Zhengyu Hu</u></strong>*, Zheyuan Xiao*=, Linxin Song, Fengqing Jiang, Yuetai Li, Zhihan Xiong, Junhao Lin, Yue Liu, Yao Su, Lijie Hu, Kaize Ding, Teng Xiao, Radha Poovendran.</div>
         <div class="paper-tags"><span class="venue venue-main">EMNLP 2026</span><span class="paper-category">🔍 Data Selection</span></div>
       </li>
-      <li data-category="preference-data">
+      <li data-category="preference-conflict">
         <a class="paper-title" href="https://arxiv.org/pdf/2410.12869">Towards Acyclic Preference Evaluation of Language Models via Multiple Evaluators</a>
         <div class="paper-authors"><strong><u>Zhengyu Hu</u></strong>, Jieyu Zhang, Zhihan Xiong, Alexander Ratner, Kaize Ding, Ranjay Krishna.</div>
-        <div class="paper-tags"><span class="venue venue-main">AAAI 2026</span><span class="venue venue-workshop">DATA-FM@ICLR 2025</span><span class="paper-category">⚖️ Preference Data</span></div>
+        <div class="paper-tags"><span class="venue venue-main">AAAI 2026</span><span class="venue venue-workshop">DATA-FM@ICLR 2025</span><span class="paper-category">⚖️ Preference Conflict</span></div>
       </li>
     </ul>
   </div>
@@ -124,10 +124,10 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
         <div class="paper-authors"><strong><u>Zhengyu Hu</u></strong>, Jianxun Lian, Zheyuan Xiao, Seraphina Zhang, Tianfu Wang, Nicholas Jing Yuan, Xing Xie, Hui Xiong.</div>
         <div class="paper-tags"><span class="venue venue-main">NeurIPS 2025</span><span class="paper-category">🧠 Cognitive and Social Computing</span></div>
       </li>
-      <li data-category="preference-data">
+      <li data-category="preference-conflict">
         <a class="paper-title" href="https://arxiv.org/pdf/2407.01085">Explaining Length Bias in LLM-Based Preference Evaluations</a>
         <div class="paper-authors"><strong><u>Zhengyu Hu</u></strong>, Linxin Song, Jieyu Zhang, Zheyuan Xiao, Tianfu Wang, Nicholas Jing Yuan, Jianxun Lian, Kaize Ding, Hui Xiong.</div>
-        <div class="paper-tags"><span class="venue venue-main">EMNLP 2025</span><span class="venue venue-workshop">DATA-FM@ICLR 2025</span><span class="paper-category">⚖️ Preference Data</span></div>
+        <div class="paper-tags"><span class="venue venue-main">EMNLP 2025</span><span class="venue venue-workshop">DATA-FM@ICLR 2025</span><span class="paper-category">⚖️ Preference Conflict</span></div>
       </li>
       <li data-category="data-selection">
         <a class="paper-title" href="https://arxiv.org/pdf/2405.15476">Editable Concept Bottleneck Models</a>

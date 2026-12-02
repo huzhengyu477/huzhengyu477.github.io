@@ -62,7 +62,7 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
   <div class="research-umbrella-label">🌐 Data-Centric AI</div>
   <div class="research-categories" role="group" aria-label="Data-Centric AI topics">
     <button type="button" class="research-category publication-filter" data-filter="preference-conflict" aria-controls="paper-list" aria-pressed="false">⚖️ Preference Conflict</button>
-    <button type="button" class="research-category publication-filter" data-filter="cognitive-and-social-computing" aria-controls="paper-list" aria-pressed="false">🧠 Cognitive and Social Computing</button>
+    <button type="button" class="research-category publication-filter" data-filter="cognitive-and-social-computing" aria-controls="paper-list" aria-pressed="false">👥 Cognitive and Social Computing</button>
     <button type="button" class="research-category publication-filter" data-filter="data-mixing" aria-controls="paper-list" aria-pressed="false">🔀 Data Mixing</button>
     <button type="button" class="research-category publication-filter" data-filter="data-selection" aria-controls="paper-list" aria-pressed="false">🔍 Data Selection</button>
   </div>
@@ -102,7 +102,7 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
       <li data-category="cognitive-and-social-computing">
         <a class="paper-title" href="https://arxiv.org/pdf/2509.10127">Population-Aligned Persona Generation for LLM-based Social Simulation</a>
         <div class="paper-authors"><strong><u>Zhengyu Hu</u></strong>, Jianxun Lian, Zheyuan Xiao, Tianfu Wang, Xiao Teng, Fengqing Jiang, Max Xiong, Yuxuan Lei, Kaize Ding, Ziang Xiao, Nicholas Jing Yuan, Xing Xie, Radha Poovendran.</div>
-        <div class="paper-tags"><span class="venue venue-main">NeurIPS 2026</span><span class="paper-category">🧠 Cognitive and Social Computing</span></div>
+        <div class="paper-tags"><span class="venue venue-main">NeurIPS 2026</span><span class="paper-category">👥 Cognitive and Social Computing</span></div>
       </li>
       <li data-category="data-selection">
         <a class="paper-title" href="https://arxiv.org/pdf/2605.26872">When the Strongest Teacher Is Not the Best Teacher: Student-Centric Answer Selection</a>
@@ -122,7 +122,7 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
       <li data-category="cognitive-and-social-computing">
         <a class="paper-title" href="https://arxiv.org/pdf/2506.13464">Unveiling the Learning Mind of Language Models: A Cognitive Framework and Empirical Study</a>
         <div class="paper-authors"><strong><u>Zhengyu Hu</u></strong>, Jianxun Lian, Zheyuan Xiao, Seraphina Zhang, Tianfu Wang, Nicholas Jing Yuan, Xing Xie, Hui Xiong.</div>
-        <div class="paper-tags"><span class="venue venue-main">NeurIPS 2025</span><span class="paper-category">🧠 Cognitive and Social Computing</span></div>
+        <div class="paper-tags"><span class="venue venue-main">NeurIPS 2025</span><span class="paper-category">👥 Cognitive and Social Computing</span></div>
       </li>
       <li data-category="preference-conflict">
         <a class="paper-title" href="https://arxiv.org/pdf/2407.01085">Explaining Length Bias in LLM-Based Preference Evaluations</a>

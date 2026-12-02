@@ -60,10 +60,9 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
 <div class="research-umbrella">
   <div class="research-umbrella-label">🌐 Data-Centric AI</div>
   <div class="research-categories" role="group" aria-label="Data-Centric AI topics">
+    <button type="button" class="research-category publication-filter" data-filter="data-curation" aria-controls="paper-list" aria-pressed="false">🗂️ Data Curation</button>
     <button type="button" class="research-category publication-filter" data-filter="preference-conflict" aria-controls="paper-list" aria-pressed="false">⚖️ Preference Conflict</button>
-    <button type="button" class="research-category publication-filter" data-filter="cognitive-and-social-computing" aria-controls="paper-list" aria-pressed="false">👥 Cognitive and Social Computing</button>
-    <button type="button" class="research-category publication-filter" data-filter="data-selection" aria-controls="paper-list" aria-pressed="false">🔍 Data Selection</button>
-    <button type="button" class="research-category publication-filter" data-filter="data-mixing" aria-controls="paper-list" aria-pressed="false">🔀 Data Mixing</button>
+    <button type="button" class="research-category publication-filter" data-filter="cognitive-social-ai" aria-controls="paper-list" aria-pressed="false">👥 Cognitive &amp; Social AI</button>
   </div>
 </div>
 
@@ -98,12 +97,12 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
   <div class="paper-year-group" data-year="2026">
     <h3 class="paper-year-heading">2026</h3>
     <ul class="paper-list">
-      <li data-category="cognitive-and-social-computing">
+      <li data-category="cognitive-social-ai">
         <a class="paper-title" href="https://arxiv.org/pdf/2509.10127">Population-Aligned Persona Generation for LLM-based Social Simulation</a>
         <div class="paper-authors"><strong><u>Zhengyu Hu</u></strong>, Jianxun Lian, Zheyuan Xiao, Tianfu Wang, Xiao Teng, Fengqing Jiang, Max Xiong, Yuxuan Lei, Kaize Ding, Ziang Xiao, Nicholas Jing Yuan, Xing Xie, Radha Poovendran.</div>
-        <div class="paper-tags"><span class="venue venue-main">NeurIPS 2026</span><span class="paper-category">👥 Cognitive and Social Computing</span></div>
+        <div class="paper-tags"><span class="venue venue-main">NeurIPS 2026</span><span class="paper-category">👥 Cognitive &amp; Social AI</span></div>
       </li>
-      <li data-category="data-selection">
+      <li data-category="data-curation">
         <a class="paper-title" href="https://arxiv.org/pdf/2605.26872">When the Strongest Teacher Is Not the Best Teacher: Student-Centric Answer Selection</a>
         <div class="paper-authors"><strong><u>Zhengyu Hu</u></strong>*, Zheyuan Xiao*=, Linxin Song, Fengqing Jiang, Yuetai Li, Zhihan Xiong, Junhao Lin, Yue Liu, Yao Su, Lijie Hu, Kaize Ding, Teng Xiao, Radha Poovendran.</div>
         <div class="paper-tags"><span class="venue venue-main">EMNLP 2026</span><span class="paper-category">🔍 Data Selection</span></div>
@@ -118,17 +117,17 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
   <div class="paper-year-group" data-year="2025">
     <h3 class="paper-year-heading">2025</h3>
     <ul class="paper-list">
-      <li data-category="cognitive-and-social-computing">
+      <li data-category="cognitive-social-ai">
         <a class="paper-title" href="https://arxiv.org/pdf/2506.13464">Unveiling the Learning Mind of Language Models: A Cognitive Framework and Empirical Study</a>
         <div class="paper-authors"><strong><u>Zhengyu Hu</u></strong>, Jianxun Lian, Zheyuan Xiao, Seraphina Zhang, Tianfu Wang, Nicholas Jing Yuan, Xing Xie, Hui Xiong.</div>
-        <div class="paper-tags"><span class="venue venue-main">NeurIPS 2025</span><span class="paper-category">👥 Cognitive and Social Computing</span></div>
+        <div class="paper-tags"><span class="venue venue-main">NeurIPS 2025</span><span class="paper-category">👥 Cognitive &amp; Social AI</span></div>
       </li>
       <li data-category="preference-conflict">
         <a class="paper-title" href="https://arxiv.org/pdf/2407.01085">Explaining Length Bias in LLM-Based Preference Evaluations</a>
         <div class="paper-authors"><strong><u>Zhengyu Hu</u></strong>, Linxin Song, Jieyu Zhang, Zheyuan Xiao, Tianfu Wang, Nicholas Jing Yuan, Jianxun Lian, Kaize Ding, Hui Xiong.</div>
         <div class="paper-tags"><span class="venue venue-main">EMNLP 2025</span><span class="venue venue-workshop">DATA-FM@ICLR 2025</span><span class="paper-category">⚖️ Preference Conflict</span></div>
       </li>
-      <li data-category="data-selection">
+      <li data-category="data-curation">
         <a class="paper-title" href="https://arxiv.org/pdf/2405.15476">Editable Concept Bottleneck Models</a>
         <div class="paper-authors">Lijie Hu*, Chenyang Ren*, <strong><u>Zhengyu Hu</u></strong>*, Hongbin Lin, Cheng-Long Wang, Hui Xiong, Di Wang.</div>
         <div class="paper-tags"><span class="venue venue-main">ICML 2025</span><span class="venue venue-workshop">DATA-FM@ICLR 2025</span><span class="paper-category">🔍 Data Selection</span></div>
@@ -138,7 +137,7 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
   <div class="paper-year-group" data-year="2024">
     <h3 class="paper-year-heading">2024</h3>
     <ul class="paper-list">
-      <li data-category="data-selection">
+      <li data-category="data-curation">
         <a class="paper-title" href="https://arxiv.org/pdf/2410.07074">Let's Ask GNN: Empowering Large Language Model for Graph In-Context Learning</a>
         <div class="paper-authors"><strong><u>Zhengyu Hu</u></strong>*, Yichuan Li*, Zhengyu Chen, Jingang Wang, Han Liu, Kyumin Lee, Kaize Ding.</div>
         <div class="paper-tags"><span class="venue venue-main">EMNLP 2024</span><span class="paper-category">🔍 Data Selection</span></div>
@@ -148,12 +147,12 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
   <div class="paper-year-group" data-year="2023">
     <h3 class="paper-year-heading">2023</h3>
     <ul class="paper-list">
-      <li data-category="data-mixing">
+      <li data-category="data-curation">
         <a class="paper-title" href="https://arxiv.org/abs/2305.12224">On the Trade-off of Intra-/Inter-class Diversity for Supervised Pre-training</a>
         <div class="paper-authors">Jieyu Zhang*, Bohan Wang*, <strong><u>Zhengyu Hu</u></strong>, Pang Wei Koh, Alexander Ratner.</div>
         <div class="paper-tags"><span class="venue venue-main">NeurIPS 2023</span><span class="paper-category">🔀 Data Mixing</span></div>
       </li>
-      <li data-category="data-selection">
+      <li data-category="data-curation">
         <a class="paper-title" href="https://dl.acm.org/doi/pdf/10.1145/3580305.3599414">Leveraging Relational Graph Neural Network for Transductive Model Ensemble</a>
         <div class="paper-authors"><strong><u>Zhengyu Hu</u></strong>, Jieyu Zhang, Haonan Wang, Siwei Liu, Shangsong Liang.</div>
         <div class="paper-tags"><span class="venue venue-main">SIGKDD 2023</span><span class="paper-category">🔍 Data Selection</span></div>

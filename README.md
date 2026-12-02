@@ -20,14 +20,14 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
 
 <div class="news-scroll" role="region" aria-labelledby="news" tabindex="0" markdown="1">
 
-- **[Nov. 2026]** We released **Qwen4-Max**, with native vision and stronger long-horizon task execution. [Announcement](https://qwen.ai/blog?id=qwen4-max)
+- **[Nov. 2026]** We released **Qwen4-Max**, with native vision and stronger long-horizon task execution. [Blog](https://qwen.ai/blog?id=qwen4-max)
 - **[Sep. 2026]** [Population-Aligned Persona Generation for LLM-based Social Simulation](https://arxiv.org/pdf/2509.10127) was accepted to **NeurIPS 2026**.
 - **[Aug. 2026]** [When the Strongest Teacher Is Not the Best Teacher: Student-Centric Answer Selection](https://arxiv.org/abs/2605.26872) was accepted to **EMNLP 2026**.
-- **[Aug. 2026]** We released **Qwen3.8-Max**, a 2.4-trillion-parameter model for coding and complex workflows. [Announcement](https://qwen.ai/blog?id=qwen3.8)
-- **[May 2026]** We released **Qwen3.7-Max**, an agent model for coding, office automation, and long-running tasks. [Announcement](https://qwen.ai/blog?id=qwen3.7)
-- **[Apr. 2026]** We released **Qwen3.6-Plus**, with improved agentic coding and multimodal reasoning. [Announcement](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen3-6-plus-to-accelerate-agentic?_p_lc=1)
+- **[Aug. 2026]** We released **Qwen3.8-Max**, a 2.4-trillion-parameter model for coding and complex workflows. [Blog](https://qwen.ai/blog?id=qwen3.8)
+- **[May 2026]** We released **Qwen3.7-Max**, an agent model for coding, office automation, and long-running tasks. [Blog](https://qwen.ai/blog?id=qwen3.7)
+- **[Apr. 2026]** We released **Qwen3.6-Plus**, with improved agentic coding and multimodal reasoning. [Blog](https://qwen.ai/blog?id=qwen3.6)
 - **[Mar. 2026]** I announced that I would join the **University of Washington, Seattle** as a Ph.D. student.
-- **[Feb. 2026]** We released **Qwen3.5-397B-A17B**, an open-weight model for multimodal agents. [Model card](https://huggingface.co/Qwen/Qwen3.5-397B-A17B)
+- **[Feb. 2026]** We released **Qwen3.5-397B-A17B**, an open-weight model for multimodal agents. [Blog](https://qwen.ai/blog?id=qwen3.5)
 - **[Dec. 2025]** I joined Alibaba's [Qwen Team](https://github.com/QwenLM) as a research intern.
 - **[Nov. 2025]** [Towards Acyclic Preference Evaluation of Language Models via Multiple Evaluators](https://arxiv.org/pdf/2410.12869) was accepted to **AAAI 2026**.
 - **[Sep. 2025]** [Unveiling the Learning Mind of Language Models](https://arxiv.org/pdf/2506.13464) was accepted to **NeurIPS 2025**.

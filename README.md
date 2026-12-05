@@ -67,16 +67,16 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
 </div>
 
 <div class="research-umbrella">
-  <div class="research-umbrella-label">🤖 Agentic System</div>
-  <div class="research-categories" role="group" aria-label="Agentic System topics">
-    <button type="button" class="research-category publication-filter" data-filter="long-horizon-agents" aria-controls="paper-list" aria-pressed="false">🧭 Long-Horizon Agents</button>
+  <div class="research-umbrella-label">🖼️ Multimodal</div>
+  <div class="research-categories" role="group" aria-label="Multimodal topics">
+    <button type="button" class="research-category publication-filter" data-filter="multimodal-grounding" aria-controls="paper-list" aria-pressed="false">🎯 Multimodal Grounding</button>
   </div>
 </div>
 
 <div class="research-umbrella">
-  <div class="research-umbrella-label">🖼️ Multimodal</div>
-  <div class="research-categories" role="group" aria-label="Multimodal topics">
-    <button type="button" class="research-category publication-filter" data-filter="multimodal-grounding" aria-controls="paper-list" aria-pressed="false">🎯 Multimodal Grounding</button>
+  <div class="research-umbrella-label">🤖 Agentic System</div>
+  <div class="research-categories" role="group" aria-label="Agentic System topics">
+    <button type="button" class="research-category publication-filter" data-filter="long-horizon-agents" aria-controls="paper-list" aria-pressed="false">🧭 Long-Horizon Agents</button>
   </div>
 </div>
 

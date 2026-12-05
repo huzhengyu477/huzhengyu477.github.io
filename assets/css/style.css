@@ -479,6 +479,8 @@ img.brand-logo[src*="qwen"] { height: 1.3em; max-width: 5.5em; vertical-align: -
 /* Ai2's wordmark is visually tall; keep it tucked into the text line. */
 img.brand-logo[src*="ai2"] { height: 0.82em; max-width: 3.6em; vertical-align: -0.08em; margin-right: 3px; }
 
+.experience-team { color: #0f766e; }
+
 /* Sidebar contact and social links */
 .profile-links { display: grid; gap: 4px; margin-top: 20px; padding: 10px; background: var(--card, #fffdf8); border: 1px solid rgba(var(--accent-rgb), 0.22); border-radius: 14px; box-shadow: 0 6px 18px rgba(36, 20, 61, 0.06); }
 

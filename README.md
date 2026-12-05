@@ -73,7 +73,15 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
   </div>
 </div>
 
+<div class="research-umbrella">
+  <div class="research-umbrella-label">🖼️ Multimodal</div>
+  <div class="research-categories" role="group" aria-label="Multimodal topics">
+    <button type="button" class="research-category publication-filter" data-filter="multimodal-grounding" aria-controls="paper-list" aria-pressed="false">🎯 Multimodal Grounding</button>
+  </div>
+</div>
+
 <div class="publication-years" id="paper-list">
+  <p class="paper-empty-state" hidden>No publications in this category yet.</p>
   <div class="paper-year-group" data-year="2026">
     <h3 class="paper-year-heading">Preprint</h3>
     <ul class="paper-list">

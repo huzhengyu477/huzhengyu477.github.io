@@ -20,7 +20,7 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
 
 <div class="news-scroll" role="region" aria-labelledby="news" tabindex="0" markdown="1">
 
-- **[Nov. 2026]** We introduced [**Infrathon**](https://infrathonx.github.io/), a benchmark that tests how well language agents optimize real-world AI infrastructure over long horizons. Thanks to Dr. [Xiao Teng](https://tengxiao1.github.io/), Prof. [Noah A. Smith](https://nasmith.github.io/), and all our collaborators for their help. [Paper](https://arxiv.org/pdf/2611.11995) · [Homepage](https://infrathonx.github.io/) · [Blog](https://infrathonx.github.io/blog.html)
+- **[Nov. 2026]** We introduced [**Infrathon**](https://infrathonx.github.io/), a benchmark that tests how well language agents optimize real-world AI infrastructure over long horizons. Thanks to Dr. [Teng Xiao](https://tengxiao1.github.io/), Prof. [Noah A. Smith](https://nasmith.github.io/), and all our collaborators for their help. [Paper](https://arxiv.org/pdf/2611.11995) · [Homepage](https://infrathonx.github.io/) · [Blog](https://infrathonx.github.io/blog.html)
 - **[Nov. 2026]** We released **Qwen4-Max** with native vision and improved performance on long-running tasks. [Blog](https://qwen.ai/blog?id=qwen4-max)
 - **[Sep. 2026]** Our paper [Population-Aligned Persona Generation for LLM-based Social Simulation](https://arxiv.org/pdf/2509.10127) was accepted to **NeurIPS 2026**.
 - **[Aug. 2026]** Our paper [When the Strongest Teacher Is Not the Best Teacher: Student-Centric Answer Selection](https://arxiv.org/abs/2605.26872) was accepted to **EMNLP 2026**.
@@ -107,7 +107,7 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
     <ul class="paper-list">
       <li data-category="cognitive-social-ai">
         <a class="paper-title" href="https://arxiv.org/pdf/2509.10127">Population-Aligned Persona Generation for LLM-based Social Simulation</a>
-        <div class="paper-authors"><strong><u>Zhengyu Hu</u></strong>, Jianxun Lian, Zheyuan Xiao, Tianfu Wang, Xiao Teng, Fengqing Jiang, Max Xiong, Yuxuan Lei, Kaize Ding, Ziang Xiao, Nicholas Jing Yuan, Xing Xie, Radha Poovendran.</div>
+        <div class="paper-authors"><strong><u>Zhengyu Hu</u></strong>, Jianxun Lian, Zheyuan Xiao, Tianfu Wang, Teng Xiao, Fengqing Jiang, Max Xiong, Yuxuan Lei, Kaize Ding, Ziang Xiao, Nicholas Jing Yuan, Xing Xie, Radha Poovendran.</div>
         <div class="paper-tags"><span class="venue venue-main">NeurIPS 2026</span><span class="paper-category">👥 Cognitive &amp; Social AI</span></div>
       </li>
       <li data-category="data-curation">

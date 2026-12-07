@@ -570,11 +570,19 @@ header .music-shortcut:hover { background: #ebf0e5; color: #263c35; }
 
 .research-categories { display: flex; flex-wrap: wrap; gap: 8px; }
 
+.research-subcategories { margin: 10px 0 0 14px; padding-left: 12px; border-left: 1px solid rgba(var(--accent-rgb), 0.3); }
+
+.research-subcategories[hidden] { display: none; }
+
 .research-category, .paper-tags > .paper-category { border: 1px solid rgba(var(--accent-rgb), 0.25); border-radius: 999px; background: var(--card, #fffdf8); color: var(--ink-1); font-weight: 600; }
 
 .research-category { display: inline-block; padding: 8px 16px; }
 
 .publication-filter { appearance: none; font: inherit; font-weight: 600; line-height: 1.4; cursor: pointer; }
+
+.publication-filter[aria-expanded]::after { content: ""; display: inline-block; width: 0.45em; height: 0.45em; margin-left: 8px; border: solid currentColor; border-width: 0 1.5px 1.5px 0; vertical-align: 0.15em; transform: rotate(45deg); }
+
+.publication-filter[aria-expanded="true"]::after { transform: rotate(225deg); }
 
 .publication-filter:hover { border-color: var(--accent); background: rgba(var(--accent-rgb), 0.1); }
 

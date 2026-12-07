@@ -3,6 +3,12 @@
   if (!list) return;
 
   const buttons = document.querySelectorAll('.publication-filter');
+  const dataCurationButton = document.querySelector('[data-filter="data-curation"]');
+  const dataCurationTopics = document.getElementById('data-curation-topics');
+  const dataCurationCategories = Array.from(
+    dataCurationTopics.querySelectorAll('.publication-filter'),
+    (button) => button.dataset.filter
+  );
   const papers = list.querySelectorAll('li[data-category]');
   const emptyState = list.querySelector('.paper-empty-state');
   const yearGroups = Array.from(list.querySelectorAll('.paper-year-group'));
@@ -11,8 +17,12 @@
   yearGroups.forEach((group) => list.appendChild(group));
 
   function showCategory(category) {
+    const selectedCategories = category === dataCurationButton.dataset.filter
+      ? dataCurationCategories
+      : [category];
+
     papers.forEach((paper) => {
-      paper.hidden = category !== 'all' && paper.dataset.category !== category;
+      paper.hidden = category !== 'all' && !selectedCategories.includes(paper.dataset.category);
     });
 
     yearGroups.forEach((group) => {
@@ -28,7 +38,16 @@
   }
 
   buttons.forEach((button) => {
-    button.addEventListener('click', () => showCategory(button.dataset.filter));
+    button.addEventListener('click', () => {
+      const category = button.dataset.filter;
+      const expanded = button === dataCurationButton
+        ? dataCurationTopics.hidden
+        : dataCurationCategories.includes(category);
+
+      dataCurationTopics.hidden = !expanded;
+      dataCurationButton.setAttribute('aria-expanded', String(expanded));
+      showCategory(category);
+    });
   });
 
   showCategory('all');

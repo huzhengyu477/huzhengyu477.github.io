@@ -92,7 +92,7 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
       <li data-category="multimodal-grounding">
         <a class="paper-title" href="https://arxiv.org/pdf/2612.09057">Now You See It, Now you Ground It: Temporal Grounding with Vision-Language Models</a>
         <div class="paper-authors"><strong><u>Zhengyu Hu</u></strong>, Jieyu Zhang, Ziqi Gao, Ranjay Krishna, Radha Poovendran.</div>
-        <div class="paper-tags"><span class="venue venue-submitted">Submitted to CVPR 2027</span><span class="paper-category">🎯 Multimodal Grounding</span></div>
+        <div class="paper-tags"><span class="venue venue-submitted">arXiv</span><span class="paper-category">🎯 Multimodal Grounding</span></div>
       </li>
       <li data-category="long-horizon-agents">
         <a class="paper-title" href="https://arxiv.org/pdf/2611.11995">Infrathon: Benchmarking Language Agents for Real-World, Long-Horizon AI Infra Optimization</a>

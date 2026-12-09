@@ -84,8 +84,11 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
   </div>
 </div>
 
-<div>
-  <button type="button" class="research-umbrella research-umbrella-filter publication-filter" data-filter="cognitive-social-ai" aria-controls="paper-list" aria-pressed="false">👥 Cognitive &amp; Social AI</button>
+<div class="research-umbrella">
+  <div class="research-umbrella-label">💬 Social Computing</div>
+  <div class="research-categories" role="group" aria-label="Social Computing topics">
+    <button type="button" class="research-category publication-filter" data-filter="cognitive-social-ai" aria-controls="paper-list" aria-pressed="false">👥 Cognitive &amp; Social AI</button>
+  </div>
 </div>
 
 <div class="publication-years" id="paper-list">

@@ -566,8 +566,6 @@ header .music-shortcut:hover { background: #ebf0e5; color: #263c35; }
 
 .research-umbrella { position: relative; border: 1.5px dashed rgba(var(--accent-rgb), 0.45); border-radius: 14px; padding: 22px 18px 14px; margin: 18px 0 22px; background: rgba(var(--accent-rgb), 0.04); }
 
-.research-umbrella-filter { display: block; width: 100%; padding: 14px 18px; color: var(--ink-1); text-align: left; }
-
 .research-umbrella-label { position: absolute; top: -12px; left: 18px; padding: 2px 12px; background: var(--card, #fffdf8); border: 1px solid rgba(var(--accent-rgb), 0.45); border-radius: 999px; font-size: 0.85em; font-weight: 700; color: var(--accent); }
 
 .research-categories { display: flex; flex-wrap: wrap; gap: 8px; }

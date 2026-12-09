@@ -66,7 +66,7 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
     <button type="button" class="research-category publication-filter" data-filter="preference-conflict" aria-controls="paper-list" aria-pressed="false">⚖️ Preference Conflict</button>
     <button type="button" class="research-category publication-filter" data-filter="data-selection" aria-controls="paper-list" aria-pressed="false">🔍 Data Selection</button>
     <button type="button" class="research-category publication-filter" data-filter="data-mixing" aria-controls="paper-list" aria-pressed="false">🔀 Data Mixing</button>
-    <button type="button" class="research-category publication-filter" data-filter="population-level-alignment" aria-controls="paper-list" aria-pressed="false">📊 Population-Level Alignment</button>
+    <button type="button" class="research-category publication-filter" data-filter="dataset-distribution-alignment" aria-controls="paper-list" aria-pressed="false">📊 Dataset Distribution Alignment</button>
   </div>
 </div>
 
@@ -81,8 +81,11 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
   <div class="research-umbrella-label">🤖 Agentic System</div>
   <div class="research-categories" role="group" aria-label="Agentic System topics">
     <button type="button" class="research-category publication-filter" data-filter="long-horizon-agents" aria-controls="paper-list" aria-pressed="false">🧭 Long-Horizon Agents</button>
-    <button type="button" class="research-category publication-filter" data-filter="cognitive-social-ai" aria-controls="paper-list" aria-pressed="false">👥 Cognitive &amp; Social AI</button>
   </div>
+</div>
+
+<div>
+  <button type="button" class="research-umbrella research-umbrella-filter publication-filter" data-filter="cognitive-social-ai" aria-controls="paper-list" aria-pressed="false">👥 Cognitive &amp; Social AI</button>
 </div>
 
 <div class="publication-years" id="paper-list">
@@ -115,13 +118,13 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
   <div class="paper-year-group" data-year="2026">
     <h3 class="paper-year-heading">2026</h3>
     <ul class="paper-list">
-      <li data-category="cognitive-social-ai population-level-alignment">
+      <li data-category="cognitive-social-ai dataset-distribution-alignment">
         <a class="paper-title" href="https://arxiv.org/pdf/2509.10127">Population-Aligned Persona Generation for LLM-based Social Simulation</a>
         <div class="paper-authors"><strong><u>Zhengyu Hu</u></strong>, Jianxun Lian, Zheyuan Xiao, Tianfu Wang, Teng Xiao, Fengqing Jiang, Max Xiong, Yuxuan Lei, Kaize Ding, Ziang Xiao, Nicholas Jing Yuan, Xing Xie, Radha Poovendran.</div>
         <div class="paper-tags">
           <span class="venue venue-main">NeurIPS 2026</span>
           <span class="paper-category">👥 Cognitive &amp; Social AI</span>
-          <span class="paper-category">📊 Population-Level Alignment</span>
+          <span class="paper-category">📊 Dataset Distribution Alignment</span>
         </div>
       </li>
       <li data-category="data-selection">

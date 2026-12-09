@@ -57,37 +57,39 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
 </div>
 <p class="pub-hint">(* denotes equal contribution; = denotes students mentored by me.)</p>
 
-<div class="research-umbrella">
-  <div class="research-umbrella-label">🌐 Data-Centric AI</div>
-  <div class="research-categories" role="group" aria-label="Data-Centric AI topics">
-    <button type="button" class="research-category publication-filter" data-filter="data-curation" aria-controls="data-curation-topics paper-list" aria-expanded="false" aria-pressed="false">🗂️ Data Curation</button>
+<div class="research-filter-grid">
+  <div class="research-umbrella">
+    <div class="research-umbrella-label">🌐 Data-Centric AI</div>
+    <div class="research-categories" role="group" aria-label="Data-Centric AI topics">
+      <button type="button" class="research-category publication-filter" data-filter="data-curation" aria-controls="data-curation-topics paper-list" aria-expanded="false" aria-pressed="false">🗂️ Data Curation</button>
+    </div>
+    <div class="research-categories research-subcategories" id="data-curation-topics" role="group" aria-label="Data Curation topics" hidden>
+      <button type="button" class="research-category publication-filter" data-filter="preference-conflict" aria-controls="paper-list" aria-pressed="false">⚖️ Preference Conflict</button>
+      <button type="button" class="research-category publication-filter" data-filter="data-selection" aria-controls="paper-list" aria-pressed="false">🔍 Data Selection</button>
+      <button type="button" class="research-category publication-filter" data-filter="data-mixing" aria-controls="paper-list" aria-pressed="false">🔀 Data Mixing</button>
+      <button type="button" class="research-category publication-filter" data-filter="dataset-distribution-alignment" aria-controls="paper-list" aria-pressed="false">📊 Distribution Alignment</button>
+    </div>
   </div>
-  <div class="research-categories research-subcategories" id="data-curation-topics" role="group" aria-label="Data Curation topics" hidden>
-    <button type="button" class="research-category publication-filter" data-filter="preference-conflict" aria-controls="paper-list" aria-pressed="false">⚖️ Preference Conflict</button>
-    <button type="button" class="research-category publication-filter" data-filter="data-selection" aria-controls="paper-list" aria-pressed="false">🔍 Data Selection</button>
-    <button type="button" class="research-category publication-filter" data-filter="data-mixing" aria-controls="paper-list" aria-pressed="false">🔀 Data Mixing</button>
-    <button type="button" class="research-category publication-filter" data-filter="dataset-distribution-alignment" aria-controls="paper-list" aria-pressed="false">📊 Distribution Alignment</button>
-  </div>
-</div>
 
-<div class="research-umbrella">
-  <div class="research-umbrella-label">🖼️ Multimodal</div>
-  <div class="research-categories" role="group" aria-label="Multimodal topics">
-    <button type="button" class="research-category publication-filter" data-filter="multimodal-grounding" aria-controls="paper-list" aria-pressed="false">🎯 Multimodal Grounding</button>
+  <div class="research-umbrella">
+    <div class="research-umbrella-label">🖼️ Multimodal</div>
+    <div class="research-categories" role="group" aria-label="Multimodal topics">
+      <button type="button" class="research-category publication-filter" data-filter="multimodal-grounding" aria-controls="paper-list" aria-pressed="false">🎯 Multimodal Grounding</button>
+    </div>
   </div>
-</div>
 
-<div class="research-umbrella">
-  <div class="research-umbrella-label">🤖 Agentic System</div>
-  <div class="research-categories" role="group" aria-label="Agentic System topics">
-    <button type="button" class="research-category publication-filter" data-filter="long-horizon-agents" aria-controls="paper-list" aria-pressed="false">🧭 Long-Horizon Agents</button>
+  <div class="research-umbrella">
+    <div class="research-umbrella-label">🤖 Agentic System</div>
+    <div class="research-categories" role="group" aria-label="Agentic System topics">
+      <button type="button" class="research-category publication-filter" data-filter="long-horizon-agents" aria-controls="paper-list" aria-pressed="false">🧭 Long-Horizon Agents</button>
+    </div>
   </div>
-</div>
 
-<div class="research-umbrella">
-  <div class="research-umbrella-label">💬 Social Computing</div>
-  <div class="research-categories" role="group" aria-label="Social Computing topics">
-    <button type="button" class="research-category publication-filter" data-filter="cognitive-social-ai" aria-controls="paper-list" aria-pressed="false">👥 Cognitive &amp; Social AI</button>
+  <div class="research-umbrella">
+    <div class="research-umbrella-label">💬 Social Computing</div>
+    <div class="research-categories" role="group" aria-label="Social Computing topics">
+      <button type="button" class="research-category publication-filter" data-filter="cognitive-social-ai" aria-controls="paper-list" aria-pressed="false">👥 Cognitive &amp; Social AI</button>
+    </div>
   </div>
 </div>
 

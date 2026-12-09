@@ -564,7 +564,11 @@ header .music-shortcut:hover { background: #ebf0e5; color: #263c35; }
 
 .publication-filter-actions .publication-filter, .publication-filter-actions .publication-scholar-link { padding: 6px 12px; }
 
-.research-umbrella { position: relative; border: 1.5px dashed rgba(var(--accent-rgb), 0.45); border-radius: 14px; padding: 22px 18px 14px; margin: 18px 0 22px; background: rgba(var(--accent-rgb), 0.04); }
+.research-filter-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 22px 16px; margin: 18px 0 22px; }
+
+@media screen and (max-width: 640px) { .research-filter-grid { grid-template-columns: 1fr; } }
+
+.research-umbrella { position: relative; border: 1.5px dashed rgba(var(--accent-rgb), 0.45); border-radius: 14px; padding: 22px 18px 14px; background: rgba(var(--accent-rgb), 0.04); }
 
 .research-umbrella-label { position: absolute; top: -12px; left: 18px; padding: 2px 12px; background: var(--card, #fffdf8); border: 1px solid rgba(var(--accent-rgb), 0.45); border-radius: 999px; font-size: 0.85em; font-weight: 700; color: var(--accent); }
 

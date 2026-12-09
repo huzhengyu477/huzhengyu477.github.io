@@ -22,7 +22,9 @@
       : [category];
 
     papers.forEach((paper) => {
-      paper.hidden = category !== 'all' && !selectedCategories.includes(paper.dataset.category);
+      const paperCategories = paper.dataset.category.split(/\s+/);
+      paper.hidden = category !== 'all'
+        && !paperCategories.some((paperCategory) => selectedCategories.includes(paperCategory));
     });
 
     yearGroups.forEach((group) => {

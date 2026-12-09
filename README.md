@@ -66,7 +66,7 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
     <button type="button" class="research-category publication-filter" data-filter="preference-conflict" aria-controls="paper-list" aria-pressed="false">⚖️ Preference Conflict</button>
     <button type="button" class="research-category publication-filter" data-filter="data-selection" aria-controls="paper-list" aria-pressed="false">🔍 Data Selection</button>
     <button type="button" class="research-category publication-filter" data-filter="data-mixing" aria-controls="paper-list" aria-pressed="false">🔀 Data Mixing</button>
-    <button type="button" class="research-category publication-filter" data-filter="dataset-distribution-alignment" aria-controls="paper-list" aria-pressed="false">📊 Dataset Distribution Alignment</button>
+    <button type="button" class="research-category publication-filter" data-filter="dataset-distribution-alignment" aria-controls="paper-list" aria-pressed="false">📊 Distribution Alignment</button>
   </div>
 </div>
 
@@ -124,7 +124,7 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
         <div class="paper-tags">
           <span class="venue venue-main">NeurIPS 2026</span>
           <span class="paper-category">👥 Cognitive &amp; Social AI</span>
-          <span class="paper-category">📊 Dataset Distribution Alignment</span>
+          <span class="paper-category">📊 Distribution Alignment</span>
         </div>
       </li>
       <li data-category="data-selection">

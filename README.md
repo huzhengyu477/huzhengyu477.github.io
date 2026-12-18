@@ -134,18 +134,19 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
         <div class="paper-tags">
           <span class="venue venue-main">NeurIPS 2026</span>
           <span class="paper-category">👥 Cognitive &amp; Social AI</span>
+          <span class="paper-category">🗂️ Data Curation</span>
           <span class="paper-category">📊 Distribution Alignment</span>
         </div>
       </li>
       <li data-category="data-selection">
         <a class="paper-title" href="https://arxiv.org/pdf/2605.26872">When the Strongest Teacher Is Not the Best Teacher: Student-Centric Answer Selection</a>
         <div class="paper-authors"><strong><u>Zhengyu Hu</u></strong>*, Zheyuan Xiao*=, Linxin Song, Fengqing Jiang, Yuetai Li, Zhihan Xiong, Junhao Lin, Yue Liu, Yao Su, Lijie Hu, Kaize Ding, Teng Xiao, Radha Poovendran.</div>
-        <div class="paper-tags"><span class="venue venue-main">EMNLP 2026</span><span class="paper-category">🔍 Data Selection</span></div>
+        <div class="paper-tags"><span class="venue venue-main">EMNLP 2026</span><span class="paper-category">🗂️ Data Curation</span><span class="paper-category">🔍 Data Selection</span></div>
       </li>
       <li data-category="preference-conflict">
         <a class="paper-title" href="https://arxiv.org/pdf/2410.12869">Towards Acyclic Preference Evaluation of Language Models via Multiple Evaluators</a>
         <div class="paper-authors"><strong><u>Zhengyu Hu</u></strong>, Jieyu Zhang, Zhihan Xiong, Alexander Ratner, Kaize Ding, Ranjay Krishna.</div>
-        <div class="paper-tags"><span class="venue venue-main">AAAI 2026</span><span class="venue venue-workshop">DATA-FM@ICLR 2025</span><span class="paper-category">⚖️ Preference Conflict</span></div>
+        <div class="paper-tags"><span class="venue venue-main">AAAI 2026</span><span class="venue venue-workshop">DATA-FM@ICLR 2025</span><span class="paper-category">🗂️ Data Curation</span><span class="paper-category">⚖️ Preference Conflict</span></div>
       </li>
     </ul>
   </div>
@@ -160,12 +161,12 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
       <li data-category="preference-conflict">
         <a class="paper-title" href="https://arxiv.org/pdf/2407.01085">Explaining Length Bias in LLM-Based Preference Evaluations</a>
         <div class="paper-authors"><strong><u>Zhengyu Hu</u></strong>, Linxin Song, Jieyu Zhang, Zheyuan Xiao, Tianfu Wang, Nicholas Jing Yuan, Jianxun Lian, Kaize Ding, Hui Xiong.</div>
-        <div class="paper-tags"><span class="venue venue-main">EMNLP 2025</span><span class="venue venue-workshop">DATA-FM@ICLR 2025</span><span class="paper-category">⚖️ Preference Conflict</span></div>
+        <div class="paper-tags"><span class="venue venue-main">EMNLP 2025</span><span class="venue venue-workshop">DATA-FM@ICLR 2025</span><span class="paper-category">🗂️ Data Curation</span><span class="paper-category">⚖️ Preference Conflict</span></div>
       </li>
       <li data-category="data-selection">
         <a class="paper-title" href="https://arxiv.org/pdf/2405.15476">Editable Concept Bottleneck Models</a>
         <div class="paper-authors">Lijie Hu*, Chenyang Ren*, <strong><u>Zhengyu Hu</u></strong>*, Hongbin Lin, Cheng-Long Wang, Hui Xiong, Di Wang.</div>
-        <div class="paper-tags"><span class="venue venue-main">ICML 2025</span><span class="venue venue-workshop">DATA-FM@ICLR 2025</span><span class="paper-category">🔍 Data Selection</span></div>
+        <div class="paper-tags"><span class="venue venue-main">ICML 2025</span><span class="venue venue-workshop">DATA-FM@ICLR 2025</span><span class="paper-category">🗂️ Data Curation</span><span class="paper-category">🔍 Data Selection</span></div>
       </li>
     </ul>
   </div>
@@ -175,7 +176,7 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
       <li data-category="data-selection">
         <a class="paper-title" href="https://arxiv.org/pdf/2410.07074">Let's Ask GNN: Empowering Large Language Model for Graph In-Context Learning</a>
         <div class="paper-authors"><strong><u>Zhengyu Hu</u></strong>*, Yichuan Li*, Zhengyu Chen, Jingang Wang, Han Liu, Kyumin Lee, Kaize Ding.</div>
-        <div class="paper-tags"><span class="venue venue-main">EMNLP 2024</span><span class="paper-category">🔍 Data Selection</span></div>
+        <div class="paper-tags"><span class="venue venue-main">EMNLP 2024</span><span class="paper-category">🗂️ Data Curation</span><span class="paper-category">🔍 Data Selection</span></div>
       </li>
     </ul>
   </div>
@@ -185,12 +186,12 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
       <li data-category="data-mixing">
         <a class="paper-title" href="https://arxiv.org/abs/2305.12224">On the Trade-off of Intra-/Inter-class Diversity for Supervised Pre-training</a>
         <div class="paper-authors">Jieyu Zhang*, Bohan Wang*, <strong><u>Zhengyu Hu</u></strong>, Pang Wei Koh, Alexander Ratner.</div>
-        <div class="paper-tags"><span class="venue venue-main">NeurIPS 2023</span><span class="paper-category">🔀 Data Mixing</span></div>
+        <div class="paper-tags"><span class="venue venue-main">NeurIPS 2023</span><span class="paper-category">🗂️ Data Curation</span><span class="paper-category">🔀 Data Mixing</span></div>
       </li>
       <li data-category="data-selection">
         <a class="paper-title" href="https://dl.acm.org/doi/pdf/10.1145/3580305.3599414">Leveraging Relational Graph Neural Network for Transductive Model Ensemble</a>
         <div class="paper-authors"><strong><u>Zhengyu Hu</u></strong>, Jieyu Zhang, Haonan Wang, Siwei Liu, Shangsong Liang.</div>
-        <div class="paper-tags"><span class="venue venue-main">SIGKDD 2023</span><span class="paper-category">🔍 Data Selection</span></div>
+        <div class="paper-tags"><span class="venue venue-main">SIGKDD 2023</span><span class="paper-category">🗂️ Data Curation</span><span class="paper-category">🔍 Data Selection</span></div>
       </li>
     </ul>
   </div>

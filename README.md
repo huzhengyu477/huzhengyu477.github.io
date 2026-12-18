@@ -121,7 +121,7 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
       <li data-category="long-horizon-agents">
         <a class="paper-title" href="https://arxiv.org/pdf/2607.12227">Rethinking the Evaluation of Harness Evolution for Agents</a>
         <div class="paper-authors">Yike Wang*, Huaisheng Zhu*, <strong><u>Zhengyu Hu</u></strong>, Yige Yuan, Zhengyu Chen, Shakti Senthil, Hannaneh Hajishirzi, Yulia Tsvetkov, Noah A. Smith, Pradeep Dasigi, Teng Xiao.</div>
-        <div class="paper-tags"><span class="venue venue-main">Accepted by ICLR 2027</span><span class="venue venue-workshop">Accepted at LLA@COLM 2026</span><span class="paper-category">🧭 Long-Horizon Agents</span></div>
+        <div class="paper-tags"><span class="venue venue-main">ICLR 2027</span><span class="venue venue-workshop">LLA@COLM 2026</span><span class="paper-category">🧭 Long-Horizon Agents</span></div>
       </li>
     </ul>
   </div>

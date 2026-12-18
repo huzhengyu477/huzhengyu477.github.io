@@ -95,7 +95,7 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
 
 <div class="publication-years" id="paper-list">
   <p class="paper-empty-state" hidden>No publications in this category yet.</p>
-  <div class="paper-year-group" data-year="2026">
+  <div class="paper-year-group">
     <h3 class="paper-year-heading">Preprint</h3>
     <ul class="paper-list">
       <li data-category="multimodal-grounding">
@@ -113,6 +113,11 @@ I am a Ph.D. student at the **University of Washington, Seattle**, advised by Pr
         <div class="paper-authors"><strong><u>Zhengyu Hu</u></strong> · Core Contributor</div>
         <div class="paper-tags"><span class="venue venue-workshop">Open Source Project</span><span class="paper-category">🧭 Long-Horizon Agents</span></div>
       </li>
+    </ul>
+  </div>
+  <div class="paper-year-group" data-year="2027">
+    <h3 class="paper-year-heading">2027</h3>
+    <ul class="paper-list">
       <li data-category="long-horizon-agents">
         <a class="paper-title" href="https://arxiv.org/pdf/2607.12227">Rethinking the Evaluation of Harness Evolution for Agents</a>
         <div class="paper-authors">Yike Wang*, Huaisheng Zhu*, <strong><u>Zhengyu Hu</u></strong>, Yige Yuan, Zhengyu Chen, Shakti Senthil, Hannaneh Hajishirzi, Yulia Tsvetkov, Noah A. Smith, Pradeep Dasigi, Teng Xiao.</div>

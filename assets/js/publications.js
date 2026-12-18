@@ -13,8 +13,10 @@
   const emptyState = list.querySelector('.paper-empty-state');
   const yearGroups = Array.from(list.querySelectorAll('.paper-year-group'));
 
-  yearGroups.sort((a, b) => Number(b.dataset.year) - Number(a.dataset.year));
-  yearGroups.forEach((group) => list.appendChild(group));
+  yearGroups
+    .filter((group) => group.hasAttribute('data-year'))
+    .sort((a, b) => Number(b.dataset.year) - Number(a.dataset.year))
+    .forEach((group) => list.appendChild(group));
 
   function showCategory(category) {
     const selectedCategories = category === dataCurationButton.dataset.filter

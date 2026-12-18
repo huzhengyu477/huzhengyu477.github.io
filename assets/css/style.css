@@ -536,7 +536,7 @@ header .music-shortcut:hover { background: #ebf0e5; color: #263c35; }
 .badge-info { background: #dbeafe; color: #1e40af; }
 
 /* Publication tags */
-.paper-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.paper-tags { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 
 .paper-tags > span, .paper-tags > a { display: inline-block; padding: 2px 8px; border-radius: 6px; font-size: 0.85em; font-weight: 600; }
 
@@ -579,6 +579,21 @@ header .music-shortcut:hover { background: #ebf0e5; color: #263c35; }
 .research-subcategories[hidden] { display: none; }
 
 .research-category, .paper-tags > .paper-category { border: 1px solid rgba(var(--accent-rgb), 0.25); border-radius: 999px; background: var(--card, #fffdf8); color: var(--ink-1); font-weight: 600; }
+
+.paper-tags > .paper-category-group {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 5px 3px 9px;
+  max-width: 100%;
+  box-sizing: border-box;
+  border-color: rgba(var(--accent-rgb), 0.45);
+  border-radius: 12px;
+  background: rgba(var(--accent-rgb), 0.06);
+}
+
+.paper-subcategory { padding: 1px 8px; border: 1px solid rgba(var(--accent-rgb), 0.25); border-radius: 999px; background: var(--card, #fffdf8); }
 
 .research-category { display: inline-block; padding: 8px 16px; }
 
